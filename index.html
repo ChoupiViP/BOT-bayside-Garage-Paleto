@@ -183,6 +183,11 @@
               <small>Aucune commande : l'envoi est automatique à chaque changement</small></p>
           </div>
           <div class="job">
+            <h3>Messages de Noël</h3>
+            <p>Pendant les fêtes (du 1er décembre au 7 janvier), le bot affiche un statut festif et prend l'avatar de Noël. Le 24 décembre à 18h, il poste un message de fêtes dans deux salons au choix, l'un pour les employés et l'autre pour les citoyens, avec un rôle mentionné dans chacun (facultatif).
+              <small>Salons et rôles à régler dans le dashboard · commande <code>/noel_envoyer</code> pour l'envoyer tout de suite, réservée à la Direction et aux Managers</small></p>
+          </div>
+          <div class="job">
             <h3>Recrutement</h3>
             <p>Un seul réglage affiche l'état du recrutement dans le salon prévu : ouvert ou fermé.
               <small>Commande <code>/recrutement</code></small></p>
@@ -244,5 +249,16 @@
       </nav>
     </div>
   </footer>
+  <script>
+    // Thème de Noël (1er décembre → 7 janvier) : le logo de fêtes remplace l'emblème, l'ancien logo revient ensuite.
+    (function () {
+      var d = new Date(), m = d.getMonth(), j = d.getDate();
+      if (m === 11 || (m === 0 && j <= 7)) {
+        var e = document.querySelector('.emblem');
+        if (e) { e.src = 'assets/logo-noel.webp'; e.alt = 'Logo de Noël Bayside Garage : bonnet de Père Noël, guirlandes lumineuses et cadeaux autour du logo'; e.setAttribute('width', '900'); e.setAttribute('height', '643'); }
+        document.title = '🎄 ' + document.title;
+      }
+    })();
+  </script>
 </body>
 </html>
