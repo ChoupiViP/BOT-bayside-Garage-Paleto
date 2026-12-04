@@ -124,6 +124,7 @@
         <p class="lead">Tickets, avis clients, candidatures, heures de service et sanctions : tout ce que l'équipe gère au quotidien, directement dans Discord.</p>
         <div class="actions">
           <a class="btn primary" href="terms.html">Conditions d'utilisation</a>
+          <a class="btn" href="nouveautes.html">Nouveautés</a>
           <a class="btn" href="privacy.html">Politique de confidentialité</a>
         </div>
       </div>
@@ -135,7 +136,7 @@
     <section id="fonctions">
       <div class="wrap">
         <h2>Ce que fait le bot</h2>
-        <p class="sub">Un outil interne, relié au site du garage. Les commandes d'administration sont réservées aux administrateurs du serveur.</p>
+        <p class="sub">Un outil interne, relié au site du garage. Les commandes d'administration sont réservées aux administrateurs du serveur, et celles de la Direction aux rôles qu'elle autorise : elles n'apparaissent pas dans la liste des autres membres.</p>
 
         <div class="slip">
           <div class="job">
@@ -178,9 +179,19 @@
               <small>Salon et rôles à régler dans le dashboard</small></p>
           </div>
           <div class="job">
+            <h3>Alerte stock bas</h3>
+            <p>Quand un article du stock du site passe sous son seuil minimum, le bot le signale dans le salon choisi : nom de l'article, quantité restante et seuil. Une rupture (plus aucune pièce) s'affiche en rouge. Seuls les rôles choisis sont mentionnés.
+              <small>Salon et rôles à régler dans le dashboard. Aucune commande : l'alerte part automatiquement</small></p>
+          </div>
+          <div class="job">
             <h3>Fréquence radio du garage</h3>
             <p>Quand la Direction change la fréquence radio du garage sur le site, le bot l'écrit dans le fil privé de chaque employé : nouvelle fréquence, ancienne fréquence et nom de la personne qui l'a changée. Chaque employé est mentionné dans son propre fil, personne d'autre n'est mentionné. Le site garde l'historique des changements et indique combien de fils ont bien été prévenus. La fréquence actuelle reste affichée en haut du site pour tous les employés.
               <small>Aucune commande : l'envoi est automatique à chaque changement</small></p>
+          </div>
+          <div class="job">
+            <h3>Messages de Noël</h3>
+            <p>Pendant les fêtes (du 1er décembre au 7 janvier), le bot affiche un statut festif et prend l'avatar de Noël. Le 24 décembre à 18h, il poste un message de fêtes dans deux salons au choix, l'un pour les employés et l'autre pour les citoyens, avec un rôle mentionné dans chacun (facultatif).
+              <small>Salons et rôles à régler dans le dashboard · commande <code>/noel_envoyer</code> pour l'envoyer tout de suite, réservée à la Direction et aux Managers</small></p>
           </div>
           <div class="job">
             <h3>Recrutement</h3>
@@ -198,6 +209,11 @@
               <small>Commande <code>/annonce</code>, réservée à la Direction et aux Managers</small></p>
           </div>
           <div class="job">
+            <h3>Partage du calendrier de la Direction</h3>
+            <p>La Direction peut partager une entrée de son calendrier (réunion, formation, entretien, event…) dans le salon de son choix : on choisit l'entrée dans une liste, puis le salon, et un rôle à mentionner si on le souhaite (sinon personne n'est mentionné). Le message reprend le sujet, les horaires, la durée, le lieu et la description. Le salon se choisit à chaque partage, depuis Discord ou depuis le bouton « Partager sur Discord » de la page Calendrier du site. Seule la Direction peut le faire (son compte Discord doit être lié à son profil sur le site), et uniquement dans un salon où elle peut elle-même écrire.
+              <small>Commande <code>/calendrier_partager</code>, réservée à la Direction. Bouton sur la page Calendrier du site</small></p>
+          </div>
+          <div class="job">
             <h3>Véhicules du garage</h3>
             <p>Le bot lit les logs de sorties et de retours de véhicules du garage (salons choisis dans le dashboard) et les envoie au site. Une page du site montre en direct qui est sorti avec quel véhicule et depuis combien de temps, avec l'historique par employé et un repère quand la personne n'est pas en service. Le bot ne fait que lire ces salons : il n'y écrit rien.
               <small>Réglage dans le dashboard (Bot, « Logs du garage »). Page « Véhicules » du site du garage</small></p>
@@ -208,8 +224,13 @@
               <small>Commandes <code>/setup</code> (rôles et catégories par raison de ticket) et <code>/creer_categories</code></small></p>
           </div>
           <div class="job">
+            <h3>Mode maintenance</h3>
+            <p>Pendant une mise à jour ou un souci, la Direction peut passer le bot en « Maintenance en cours » : son statut passe en « Ne pas déranger » pour que tout le monde sache qu'il peut ne pas répondre. La même commande le remet en service, sans redémarrage.
+              <small>Commande <code>/maintenance</code>, réservée à la Direction et aux Managers, ou bouton dans le dashboard</small></p>
+          </div>
+          <div class="job">
             <h3>Dashboard web</h3>
-            <p>Toute la configuration du bot (tickets, salons, rôles, message de bienvenue) se règle depuis une page web, avec des listes déroulantes. On peut aussi y ouvrir ou fermer le recrutement d'un clic, activer le mode maintenance, choisir le jour et l'heure du rappel de planning et régler le blocage automatique du lundi, voir les statistiques du mois (tickets ouverts, notes moyennes des mécanos, comptées à partir de leur mise en service) et consulter le journal des dernières modifications (qui a changé quoi, et quand). Connexion avec Discord, réservée aux administrateurs du serveur et aux rôles qu'ils autorisent, par exemple Patron et Co-patron. Les rôles avec des permissions sensibles (administrateur, expulsion, bannissement, exclusion) ne peuvent pas être attribués automatiquement.
+            <p>Toute la configuration du bot (tickets, salons, rôles, message de bienvenue) se règle depuis une page web, avec des listes déroulantes. On peut aussi y ouvrir ou fermer le recrutement d'un clic, activer le mode maintenance, choisir le jour et l'heure du rappel de planning et régler le blocage automatique du lundi, voir les statistiques du mois (tickets ouverts, notes moyennes des mécanos, comptées à partir de leur mise en service) et consulter le journal des dernières modifications (qui a changé quoi, et quand). Les administrateurs y choisissent aussi les rôles de la Direction et des Managers, ceux qui décident des candidatures et utilisent les commandes de la Direction. Connexion avec Discord, réservée aux administrateurs du serveur et aux rôles qu'ils autorisent, par exemple Patron et Co-patron. Les rôles avec des permissions sensibles (administrateur, expulsion, bannissement, exclusion) ne peuvent pas être attribués automatiquement.
               <small><a href="https://dashboard-bayside.viphome.fr/dashboard/" rel="noopener">Ouvrir le dashboard</a>. Alternative à la commande <code>/setup</code></small></p>
           </div>
         </div>
@@ -238,11 +259,23 @@
     <div class="wrap">
       <span>Bot du garage Bayside Garage Paleto, serveur de jeu de rôle.</span>
       <nav>
+        <a href="nouveautes.html">Nouveautés</a>
         <a href="terms.html">Conditions d'utilisation</a>
         <a href="privacy.html">Politique de confidentialité</a>
         <a href="https://github.com/ChoupiViP">GitHub</a>
       </nav>
     </div>
   </footer>
+  <script>
+    // Thème de Noël (1er décembre → 7 janvier) : le logo de fêtes remplace l'emblème, l'ancien logo revient ensuite.
+    (function () {
+      var d = new Date(), m = d.getMonth(), j = d.getDate();
+      if (m === 11 || (m === 0 && j <= 7)) {
+        var e = document.querySelector('.emblem');
+        if (e) { e.src = 'assets/logo-noel.webp'; e.alt = 'Logo de Noël Bayside Garage : bonnet de Père Noël, guirlandes lumineuses et cadeaux autour du logo'; e.setAttribute('width', '900'); e.setAttribute('height', '643'); }
+        document.title = '🎄 ' + document.title;
+      }
+    })();
+  </script>
 </body>
 </html>

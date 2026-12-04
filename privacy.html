@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="meta">Bot Discord « Bayside Garage Paleto » · Dernière mise à jour : 16 novembre 2026</p>
+  <p class="meta">Bot Discord « Bayside Garage Paleto » · Dernière mise à jour : 4 décembre 2026</p>
 
   <p>Ce bot est un outil interne du garage Bayside Garage Paleto (serveur de jeu de rôle). Cette page explique quelles données il traite, pourquoi, combien de temps elles sont conservées et comment demander leur suppression.</p>
 
@@ -77,6 +77,31 @@
       <td>Le bot crée un fil privé nommé d'après l'employé et y ajoute l'employé, le Patron, le Co-PDG et son manager direct. L'identifiant du fil est conservé sur le profil du site (Supabase).</td>
     </tr>
     <tr>
+      <td>Absences du planning</td>
+      <td>Nom de l'employé, dates et motif de l'absence déclarée sur le site, puis décision (acceptée ou refusée) et nom du membre de la Direction qui a répondu.</td>
+      <td>Publiées dans le salon choisi dans le dashboard ; la décision est enregistrée dans la base de données du site (Supabase) et l'employé est prévenu dans son fil.</td>
+    </tr>
+    <tr>
+      <td>Partage du calendrier (<code>/calendrier_partager</code>)</td>
+      <td>Entrée du calendrier de la Direction choisie (sujet, horaires, lieu, description) et nom de la personne qui la partage.</td>
+      <td>Lue dans la base de données du site (Supabase) et publiée dans le salon choisi au moment du partage.</td>
+    </tr>
+    <tr>
+      <td>Alerte stock bas</td>
+      <td>Nom de l'article, quantité restante et seuil minimum.</td>
+      <td>Publiés dans le salon d'alerte choisi dans le dashboard. Rien d'autre n'est enregistré par le bot.</td>
+    </tr>
+    <tr>
+      <td>Fréquence radio</td>
+      <td>Nouvelle et ancienne fréquence, nom de la personne qui l'a changée.</td>
+      <td>Publiées dans le fil privé de chaque employé. L'historique est gardé par le site (Supabase).</td>
+    </tr>
+    <tr>
+      <td>Messages de Noël</td>
+      <td>Aucune donnée personnelle : seulement les salons et le rôle choisis dans le dashboard.</td>
+      <td>Message publié dans les deux salons choisis.</td>
+    </tr>
+    <tr>
       <td>Configuration</td>
       <td>Identifiants de salons, de rôles et de serveurs, message de bienvenue.</td>
       <td>Base de données du site (Supabase).</td>
@@ -121,7 +146,7 @@
   <h2>8. Modifications</h2>
   <p>Cette politique peut évoluer avec le bot. La date de dernière mise à jour figure en haut de cette page.</p>
 
-  <nav><a href="index.html">Accueil</a><a href="terms.html">Conditions d'utilisation</a></nav>
+  <nav><a href="index.html">Accueil</a><a href="nouveautes.html">Nouveautés</a><a href="terms.html">Conditions d'utilisation</a></nav>
 </main>
 </body>
 </html>
