@@ -178,6 +178,11 @@
               <small>Salon et rôles à régler dans le dashboard</small></p>
           </div>
           <div class="job">
+            <h3>Alerte stock bas</h3>
+            <p>Quand un article du stock du site passe sous son seuil minimum, le bot le signale dans le salon choisi : nom de l'article, quantité restante et seuil. Une rupture (plus aucune pièce) s'affiche en rouge. Seuls les rôles choisis sont mentionnés.
+              <small>Salon et rôles à régler dans le dashboard. Aucune commande : l'alerte part automatiquement</small></p>
+          </div>
+          <div class="job">
             <h3>Fréquence radio du garage</h3>
             <p>Quand la Direction change la fréquence radio du garage sur le site, le bot l'écrit dans le fil privé de chaque employé : nouvelle fréquence, ancienne fréquence et nom de la personne qui l'a changée. Chaque employé est mentionné dans son propre fil, personne d'autre n'est mentionné. Le site garde l'historique des changements et indique combien de fils ont bien été prévenus. La fréquence actuelle reste affichée en haut du site pour tous les employés.
               <small>Aucune commande : l'envoi est automatique à chaque changement</small></p>
@@ -216,6 +221,11 @@
             <h3>Accueil et rôles</h3>
             <p>Message de bienvenue et rôles automatiques pour les nouveaux membres, réglables par un administrateur.
               <small>Commandes <code>/setup</code> (rôles et catégories par raison de ticket) et <code>/creer_categories</code></small></p>
+          </div>
+          <div class="job">
+            <h3>Mode maintenance</h3>
+            <p>Pendant une mise à jour ou un souci, la Direction peut passer le bot en « Maintenance en cours » : son statut passe en « Ne pas déranger » pour que tout le monde sache qu'il peut ne pas répondre. La même commande le remet en service, sans redémarrage.
+              <small>Commande <code>/maintenance</code>, réservée à la Direction et aux Managers, ou bouton dans le dashboard</small></p>
           </div>
           <div class="job">
             <h3>Dashboard web</h3>

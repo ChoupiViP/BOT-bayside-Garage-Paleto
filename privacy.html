@@ -77,6 +77,31 @@
       <td>Le bot crée un fil privé nommé d'après l'employé et y ajoute l'employé, le Patron, le Co-PDG et son manager direct. L'identifiant du fil est conservé sur le profil du site (Supabase).</td>
     </tr>
     <tr>
+      <td>Absences du planning</td>
+      <td>Nom de l'employé, dates et motif de l'absence déclarée sur le site, puis décision (acceptée ou refusée) et nom du membre de la Direction qui a répondu.</td>
+      <td>Publiées dans le salon choisi dans le dashboard ; la décision est enregistrée dans la base de données du site (Supabase) et l'employé est prévenu dans son fil.</td>
+    </tr>
+    <tr>
+      <td>Partage du calendrier (<code>/calendrier_partager</code>)</td>
+      <td>Entrée du calendrier de la Direction choisie (sujet, horaires, lieu, description) et nom de la personne qui la partage.</td>
+      <td>Lue dans la base de données du site (Supabase) et publiée dans le salon choisi au moment du partage.</td>
+    </tr>
+    <tr>
+      <td>Alerte stock bas</td>
+      <td>Nom de l'article, quantité restante et seuil minimum.</td>
+      <td>Publiés dans le salon d'alerte choisi dans le dashboard. Rien d'autre n'est enregistré par le bot.</td>
+    </tr>
+    <tr>
+      <td>Fréquence radio</td>
+      <td>Nouvelle et ancienne fréquence, nom de la personne qui l'a changée.</td>
+      <td>Publiées dans le fil privé de chaque employé. L'historique est gardé par le site (Supabase).</td>
+    </tr>
+    <tr>
+      <td>Messages de Noël</td>
+      <td>Aucune donnée personnelle : seulement les salons et le rôle choisis dans le dashboard.</td>
+      <td>Message publié dans les deux salons choisis.</td>
+    </tr>
+    <tr>
       <td>Configuration</td>
       <td>Identifiants de salons, de rôles et de serveurs, message de bienvenue.</td>
       <td>Base de données du site (Supabase).</td>
